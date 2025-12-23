@@ -1,0 +1,13 @@
+{% extends 'home.html' %}
+{% block content %}
+{% for p in products %}
+    <h2>{{ p.title }}</h2>
+    <img src="{{ p.image.url }}" alt="{{ p.title }}">
+    <p>{{ p.description }}</p>
+    <p>Price: {{ p.price }}</p>
+    <p>Quantity: {{ p.quantity }}</p>
+    <p>Category: {{ p.category }}</p>
+    <p>Created by: {{ p.created_by }}</p>
+{% endfor %}
+{% endblock %}
+

@@ -1,0 +1,7 @@
+{% extends 'home.html' %}
+{% block content %}
+{% for c in category %}
+    <h2>{{ c.category_name }}</h2>
+    <p>{{ p.description }}</p>
+{% endfor %}
+{% endblock %}
